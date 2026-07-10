@@ -1,6 +1,6 @@
 # Frontend AI Capstone
 
-This repository contains my capstone project for the FlyRank Frontend AI Engineering Internship.
+A capstone project developed as part of the FlyRank Frontend AI Engineering Internship, demonstrating frontend development with AI-assisted engineering practices, clean code conventions, and structured version control.
 
 ## Tech Stack
 
