@@ -1,7 +1,15 @@
+body {
+  background: #f4f6f9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
 .container {
-  max-width: 400px;
+  width: 420px;
   margin: 40px auto;
-  font-family: Arial, sans-serif;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
 }
 
 form {
@@ -9,11 +17,35 @@ form {
   flex-direction: column;
 }
 
+label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
 input {
-  margin-bottom: 15px;
   padding: 10px;
+  margin-top: 5px;
+}
+
+.checkbox {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
 
 button {
+  margin-top: 20px;
   padding: 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+span {
+  color: red;
+  font-size: 13px;
 }
